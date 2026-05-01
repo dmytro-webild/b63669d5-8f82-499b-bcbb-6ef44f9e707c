@@ -62,15 +62,15 @@ export default function LandingPage() {
       description="Rivo connects you with handpicked fashion from local suppliers, curated by students who get style. Shop trending pieces, track every order, and support the community behind every purchase."
       leftCarouselItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/fashion-photo-young-magnificent-woman-pink-shirt_158595-1036.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fashion-photo-young-magnificent-woman-pink-shirt_158595-1036.jpg?_wi=1",
           imageAlt: "Trendy fashion style",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/textured-yellow-coat-close-up_23-2148237598.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/textured-yellow-coat-close-up_23-2148237598.jpg?_wi=1",
           imageAlt: "Clothing quality detail",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-friends-posing-together_52683-88926.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-friends-posing-together_52683-88926.jpg?_wi=1",
           imageAlt: "Group style session",
         },
         {
@@ -197,7 +197,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/close-up-hands-using-sewing-machine_23-2148754139.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/fashion-photo-young-magnificent-woman-pink-shirt_158595-1036.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/fashion-photo-young-magnificent-woman-pink-shirt_158595-1036.jpg?_wi=2",
           imageAlt: "quality fashion fabric close up",
         },
         {
@@ -212,7 +212,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/deliveryman-with-blue-cap-moving-boxes_1156-309.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/textured-yellow-coat-close-up_23-2148237598.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/textured-yellow-coat-close-up_23-2148237598.jpg?_wi=2",
           imageAlt: "quality fashion fabric close up",
         },
         {
@@ -227,7 +227,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/still-life-graphic-design-office_23-2151345401.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-friends-posing-together_52683-88926.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-friends-posing-together_52683-88926.jpg?_wi=2",
           imageAlt: "quality fashion fabric close up",
         },
       ]}
